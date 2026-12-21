@@ -25,7 +25,7 @@ function Brand({ light = false }: { light?: boolean }) {
   const [failed, setFailed] = useState(false)
   return (
     <a className={`brand ${light ? 'brand-light' : ''}`} href="#inicio" aria-label="Método Prumo - início">
-      {!failed && <img src={light ? '/assets/Logo_Metodo_Prumo_fundo_azul.png' : '/assets/Logo_Metodo_Prumo_fundo_claro.png'} alt="Método Prumo" onError={() => setFailed(true)} />}
+      {!failed && <img src={light ? './assets/Logo_Metodo_Prumo_fundo_azul.png' : './assets/Logo_Metodo_Prumo_fundo_claro.png'} alt="Método Prumo" onError={() => setFailed(true)} />}
       {failed && <span className="brand-fallback"><span className="brand-mark">P</span><span>Método <b>Prumo</b></span></span>}
     </a>
   )
