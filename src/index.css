@@ -287,6 +287,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline: 2px solid 
   .button { font-size: 13px; }
   .footer-contact { overflow-wrap: anywhere; }
 }
+.scroll-reveal { opacity: .25; translate: 0 24px; transition: opacity .65s ease, translate .65s cubic-bezier(.2,.7,.2,1), transform .25s ease, box-shadow .25s ease; }
+.scroll-reveal.is-revealed { opacity: 1; translate: 0 0; }
+.step-accent { transition: width .3s ease; }
+.button .arrow, .nav-cta .arrow { transition: transform .25s ease; }
+.faq-item[open] > p { animation: prumo-enter .3s ease-out both; }
+@media (hover: hover) {
+  .step-card:hover .step-accent { width: 64px; }
+  .button:hover .arrow, .nav-cta:hover .arrow { transform: translate(3px,-3px); }
+}
+@supports (animation-timeline: scroll()) {
+  .site-header::after { content: ''; position: absolute; bottom: 0; left: 0; height: 3px; width: 100%; background: var(--gold); transform-origin: left; animation: reading-progress linear both; animation-timeline: scroll(root); }
+  @keyframes reading-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+}
 @media (prefers-reduced-motion: reduce) {
+  .scroll-reveal { opacity: 1; translate: none; }
   *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }

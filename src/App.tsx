@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 const LIST_URL = 'https://forms.cloud.microsoft/r/yjYTJ770XV'
 const WHATSAPP_URL = 'https://wa.me/5511966400190?text=Ol%C3%A1%2C%20Andrea.%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20M%C3%A9todo%20Prumo'
@@ -48,6 +48,27 @@ function Arrow() {
 function App() {
   const [menuOpen, setMenuOpen] = useState(false)
   const closeMenu = () => setMenuOpen(false)
+
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return
+    const elements = document.querySelectorAll<HTMLElement>('main .section-heading, .problem-content, .audience-heading, .about-copy, .about-visual, .step-card, .audience-card, .format-card, .proof-item, .faq-intro, .faq-item, .final-cta-inner')
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-revealed')
+          observer.unobserve(entry.target)
+        }
+      })
+    }, { threshold: 0.08 })
+    elements.forEach((element) => {
+      element.classList.add('scroll-reveal')
+      observer.observe(element)
+    })
+    return () => {
+      observer.disconnect()
+      elements.forEach((element) => element.classList.remove('scroll-reveal', 'is-revealed'))
+    }
+  }, [])
 
   return (
     <>
