@@ -73,7 +73,7 @@ function App() {
           <div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" />
           <div className="container hero-grid">
             <div className="hero-copy">
-              <div className="eyebrow eyebrow-light"><span /> Gestão que sai do papel</div>
+              <div className="eyebrow eyebrow-light"><span /> O Método Prumo</div>
               <h1>Método Prumo: <em>a NR-1 aplicada na rotina de gestão.</em></h1>
               <p className="hero-subtitle">Para a segurança do trabalho e o RH: estruturar a NR-1 por completo e implantar na rotina da empresa, com plano de ação e evidência.</p>
               <p className="hero-proof"><span className="proof-line" />Método aplicado e validado em empresas.</p>
@@ -83,7 +83,7 @@ function App() {
               <p className="button-note">Entre na lista e saiba primeiro quando abrem as próximas turmas. Sem compromisso.</p>
             </div>
             <div className="hero-visual">
-              <div className="hero-photo-frame"><PhotoSlot src="/assets/andrea-corpo-inteiro.jpg" alt="Andrea Freitas, foto de corpo inteiro" className="hero-photo" /></div>
+              <div className="hero-photo-frame"><PhotoSlot src="./assets/andrea-corpo-inteiro.jpg" alt="Andrea Freitas, foto de corpo inteiro" className="hero-photo" /></div>
               <div className="hero-seal"><span className="seal-small">MÉTODO</span><strong>PRUMO</strong><span className="seal-rule" /><span className="seal-small">NR-1 NA GESTÃO</span></div>
               <img className="hero-plumb" src="/assets/Simbolo_fio_de_prumo_fundo_azul.png" alt="" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = 'none' }} />
             </div>
@@ -95,7 +95,7 @@ function App() {
           <div className="container problem-grid">
             <div className="section-kicker"><span>01</span><span className="kicker-rule" /> O desafio</div>
             <div className="problem-content">
-              <h2>O documento existe.<br /><em>Mas a gestão precisa acontecer.</em></h2>
+              <h2>O problema</h2>
               <p>A maioria das empresas já tem o PGR com os riscos psicossociais mapeados. O documento existe, mas a gestão fica no ar. A segurança do trabalho precisa aprender a estruturar o risco e mostrar ao RH o que deve ser feito. O RH precisa aprender a implantar isso na rotina. São duas frentes que quase nunca se encontram, e é aí que o tema para no papel. O Método Prumo une as duas, da estrutura à rotina, com plano de ação e evidência.</p>
               <div className="problem-stamp"><span>Da estrutura</span><b>→</b><span>à rotina</span></div>
             </div>
@@ -106,7 +106,7 @@ function App() {
           <div className="container">
             <div className="section-heading">
               <div className="section-kicker section-kicker-light"><span>02</span><span className="kicker-rule" /> O método</div>
-              <h2>Uma sequência clara.<br /><em>Do documento à rotina — e de volta.</em></h2>
+              <h2>O método</h2>
               <p>O Método Prumo organiza a NR-1 numa sequência que vai do documento à rotina e volta ao documento, com evidência.</p>
             </div>
             <div className="steps-grid">
@@ -153,7 +153,7 @@ function App() {
             </div>
             <div className="about-copy">
               <div className="section-kicker"><span>04</span><span className="kicker-rule" /> Quem conduz</div>
-              <span className="overline">Experiência aplicada à gestão</span>
+              <span className="overline">Quem conduz</span>
               <h2>Quem conduz<br /><em>o Método Prumo.</em></h2>
               <p>Andrea Freitas é engenheira de segurança do trabalho. Aplicou e validou o Método Prumo em empresas e hoje ensina RH e lideranças a gerir a NR-1 na rotina, com plano de ação e evidência. São mais de 30 anos em gestão de equipes e desenvolvimento de gestores.</p>
               <div className="about-signature">Andrea Freitas<span>Engenheira de segurança do trabalho</span></div>
@@ -165,7 +165,7 @@ function App() {
           <div className="container">
             <div className="section-heading formats-heading">
               <div className="section-kicker section-kicker-light"><span>05</span><span className="kicker-rule" /> Formatos</div>
-              <h2>Dois formatos.<br /><em>Um método aplicado.</em></h2>
+              <h2>Formatos</h2>
             </div>
             <div className="format-grid">
               <article className="format-card format-card-essential">
@@ -188,8 +188,8 @@ function App() {
         <section className="proof section-pad" id="resultados">
           <div className="container">
             <div className="section-heading proof-heading">
-              <div className="section-kicker"><span>06</span><span className="kicker-rule" /> Aplicação na prática</div>
-              <h2>Da estrutura à gestão.<br /><em>Com evidência.</em></h2>
+              <div className="section-kicker"><span>06</span><span className="kicker-rule" /> Prova</div>
+              <h2>Prova</h2>
             </div>
             <div className="proof-list">
               <article className="proof-item">
@@ -212,7 +212,7 @@ function App() {
           <div className="container faq-grid">
             <div className="faq-intro">
               <div className="section-kicker section-kicker-light"><span>07</span><span className="kicker-rule" /> Perguntas frequentes</div>
-              <h2>Ficou com<br /><em>alguma dúvida?</em></h2>
+              <h2>Perguntas<br /><em>frequentes.</em></h2>
             </div>
             <div className="faq-list">
               {faqs.map(([question, answer]) => (
@@ -230,7 +230,7 @@ function App() {
             <div className="cta-symbol">P</div>
             <div className="final-cta-copy">
               <span className="overline">Método Prumo</span>
-              <h2>A NR-1 aplicada<br /><em>na rotina de gestão.</em></h2>
+              <h2>Método Prumo</h2>
               <p>Entre na lista e saiba primeiro quando abrem as próximas turmas. Sem compromisso.</p>
               <div className="final-actions">
                 <a className="button button-gold" href={LIST_URL} target="_blank" rel="noreferrer">Entrar na lista <Arrow /></a>
