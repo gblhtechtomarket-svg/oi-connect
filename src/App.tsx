@@ -83,7 +83,7 @@ function App() {
               <p className="button-note">Entre na lista e saiba primeiro quando abrem as próximas turmas. Sem compromisso.</p>
             </div>
             <div className="hero-visual">
-              <div className="hero-photo-frame"><PhotoSlot src="./assets/andrea-corpo-inteiro.jpeg" alt="Andrea Freitas, foto de corpo inteiro" className="hero-photo" /></div>
+              <div className="hero-photo-frame"><PhotoSlot src="./assets/andrea-corpo-inteiro.jpeg?v=5b06943aaa70" alt="Andrea Freitas, foto de corpo inteiro" className="hero-photo" /></div>
               <div className="hero-seal"><span className="seal-small">MÉTODO</span><strong>PRUMO</strong><span className="seal-rule" /><span className="seal-small">NR-1 NA GESTÃO</span></div>
               <img className="hero-plumb" src="./assets/Simbolo_fio_de_prumo_fundo_azul.png" alt="" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = 'none' }} />
             </div>
@@ -147,7 +147,7 @@ function App() {
         <section className="about section-pad" id="andrea">
           <div className="container about-grid">
             <div className="about-visual">
-              <div className="about-photo-frame"><PhotoSlot src="./assets/andrea-bracos-cruzados.jpeg" alt="Andrea Freitas com os braços cruzados" className="about-photo" /></div>
+              <div className="about-photo-frame"><PhotoSlot src="./assets/andrea-bracos-cruzados.jpeg?v=43577cac7683" alt="Andrea Freitas com os braços cruzados" className="about-photo" /></div>
               <div className="about-caption"><span className="caption-line" />Andrea Freitas</div>
               <img className="about-symbol" src="./assets/Simbolo_fio_de_prumo_fundo_claro.png" alt="" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = 'none' }} />
             </div>
