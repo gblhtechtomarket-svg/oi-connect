@@ -85,7 +85,7 @@ function App() {
             <div className="hero-visual">
               <div className="hero-photo-frame"><PhotoSlot src="./assets/andrea-corpo-inteiro.jpg" alt="Andrea Freitas, foto de corpo inteiro" className="hero-photo" /></div>
               <div className="hero-seal"><span className="seal-small">MÉTODO</span><strong>PRUMO</strong><span className="seal-rule" /><span className="seal-small">NR-1 NA GESTÃO</span></div>
-              <img className="hero-plumb" src="/assets/Simbolo_fio_de_prumo_fundo_azul.png" alt="" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = 'none' }} />
+              <img className="hero-plumb" src="./assets/Simbolo_fio_de_prumo_fundo_azul.png" alt="" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = 'none' }} />
             </div>
           </div>
           <div className="hero-bottom-line" />
@@ -147,9 +147,9 @@ function App() {
         <section className="about section-pad" id="andrea">
           <div className="container about-grid">
             <div className="about-visual">
-              <div className="about-photo-frame"><PhotoSlot src="/assets/andrea-bracos-cruzados.jpg" alt="Andrea Freitas com os braços cruzados" className="about-photo" /></div>
+              <div className="about-photo-frame"><PhotoSlot src="./assets/andrea-bracos-cruzados.jpg" alt="Andrea Freitas com os braços cruzados" className="about-photo" /></div>
               <div className="about-caption"><span className="caption-line" />Andrea Freitas</div>
-              <img className="about-symbol" src="/assets/Simbolo_fio_de_prumo_fundo_claro.png" alt="" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = 'none' }} />
+              <img className="about-symbol" src="./assets/Simbolo_fio_de_prumo_fundo_claro.png" alt="" aria-hidden="true" onError={(e) => { e.currentTarget.style.display = 'none' }} />
             </div>
             <div className="about-copy">
               <div className="section-kicker"><span>04</span><span className="kicker-rule" /> Quem conduz</div>
