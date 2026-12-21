@@ -35,7 +35,7 @@ function PhotoSlot({ src, alt, className = '' }: { src: string; alt: string; cla
   const [failed, setFailed] = useState(false)
   return (
     <div className={`photo-slot ${className}`}>
-      {!failed && <img src={src} alt={alt} onError={() => setFailed(true)} loading="lazy" />}
+      {!failed && <img src={src} alt={alt} onError={() => setFailed(true)} loading={className === 'hero-photo' ? 'eager' : 'lazy'} decoding="async" />}
       {failed && <div className="photo-placeholder" aria-hidden="true"><span className="placeholder-symbol">P</span><span>Foto de Andrea Freitas</span></div>}
     </div>
   )
