@@ -1,24 +1,14 @@
-# OI Connect
+# Método Prumo — Landing page
 
-OI
+Projeto frontend estático em React, Vite, TypeScript e Tailwind CSS, preparado para build em `dist` e publicação em hospedagem compartilhada tradicional.
 
-This project was built with [Lovable](https://lovable.dev).
+As fotografias originais e os arquivos de identidade visual serão inseridos posteriormente em `public/assets/`, nos espaços indicados pelo projeto.
 
-## Build with Lovable
+## Desenvolvimento
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/3b7c9b0b-3985-45aa-9203-c13ab8612eab).
+- `npm install`
+- `npm run dev`
+- `npm run build`
+- `npm run preview`
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+A publicação é feita enviando o conteúdo de `dist/` para a pasta pública da hospedagem.
