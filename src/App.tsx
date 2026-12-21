@@ -53,7 +53,7 @@ function App() {
     <>
       <header className="site-header">
         <div className="container header-inner">
-          <Brand />
+          <Brand light />
           <button className="menu-toggle" type="button" aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'} aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>
             <span /><span /><span />
           </button>
