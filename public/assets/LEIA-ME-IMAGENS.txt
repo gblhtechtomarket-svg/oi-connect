@@ -1,0 +1,26 @@
+ARQUIVOS VISUAIS DO MÉTODO PRUMO
+
+Substitua/adicone os arquivos originais nesta pasta usando estes nomes:
+
+1. Logo_Metodo_Prumo_fundo_azul.png
+   Logo para o cabeçalho (faixa clara) e áreas claras.
+
+2. Logo_Metodo_Prumo_fundo_claro.png
+   Logo para uso em áreas claras, conforme a orientação da cliente.
+
+3. Simbolo_fio_de_prumo_fundo_azul.png
+   Símbolo decorativo para fundo azul.
+
+4. Simbolo_fio_de_prumo_fundo_claro.png
+   Símbolo decorativo para fundo claro.
+
+5. Compartilhamento_Metodo_Prumo_1200x630.png
+   Imagem Open Graph para prévia de compartilhamento.
+
+6. andrea-corpo-inteiro.jpg
+   Foto de corpo inteiro para o topo (hero).
+
+7. andrea-bracos-cruzados.jpg
+   Foto de Andrea com braços cruzados para a seção "Quem conduz".
+
+As fotos não foram inventadas nem substituídas por imagens de banco. Enquanto os arquivos não forem adicionados, a página exibe um espaço visual neutro.
